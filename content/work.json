@@ -12,7 +12,7 @@
       "title1": "PPA Asia 2026",
       "title2": "Hanoi Tour",
       "role": "Videographer · Editor",
-      "featured": true
+      "featured": false
     },
     {
       "youtube_id": "ZAfYxYHDnCE",
@@ -62,6 +62,13 @@
       "title2": "documentary",
       "role": "Videographer · Editor · Colorist",
       "featured": false
+    },
+    {
+      "featured": true,
+      "youtube_id": "Tyw8ykNe898",
+      "title1": "THE HANOI RUN CLUB x PUMA | Hanoi Midnight 2026",
+      "title2": "COMMERCIAL",
+      "role": "Director · Cam Op · Editor"
     }
   ]
 }
