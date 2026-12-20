@@ -1,11 +1,32 @@
 {
   "items": [
     {
+      "featured": false,
+      "youtube_id": "LiPaw28N_d4",
+      "title1": "A GIN STORY",
+      "title2": "DOCUMENTARY",
+      "role": "Director · Editor"
+    },
+    {
       "featured": true,
       "youtube_id": "Tyw8ykNe898",
       "title1": "THE HANOI RUN CLUB x PUMA",
       "title2": "COMMERCIAL",
       "role": "Director · Cam Op · Editor"
+    },
+    {
+      "featured": false,
+      "youtube_id": "53MkZ6__hXk",
+      "title1": "MinhMiGoi x OPPO FindX10 Pro Max",
+      "title2": "Short Commercial",
+      "role": "Editor"
+    },
+    {
+      "featured": false,
+      "title1": "MinhMiGoi x iPhone Duo",
+      "title2": "Short Commercial",
+      "role": "Editor",
+      "youtube_id": "QCZ_7IJWprU"
     },
     {
       "featured": true,
