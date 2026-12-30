@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "featured": false,
-      "youtube_id": "LiPaw28N_d4",
-      "title1": "A GIN STORY",
-      "title2": "DOCUMENTARY",
-      "role": "Director · Editor"
-    },
-    {
       "featured": true,
       "youtube_id": "Tyw8ykNe898",
       "title1": "THE HANOI RUN CLUB x PUMA",
@@ -34,6 +27,13 @@
       "title1": "THE CAPITAL LEGACY",
       "title2": "MUSIC VIDEO",
       "role": "Cam Op · Editor"
+    },
+    {
+      "featured": true,
+      "youtube_id": "LiPaw28N_d4",
+      "title1": "A GIN STORY",
+      "title2": "DOCUMENTARY",
+      "role": "Director · Editor"
     },
     {
       "youtube_id": "wi4yGa61MyI",
